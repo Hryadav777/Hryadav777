@@ -43,11 +43,26 @@ My primary focus is frontend development with **React, Redux, and Tailwind CSS**
 | Database | MongoDB |
 | Tools | Git, GitHub, VS Code, Postman |
 
-## Featured Projects
+## Featured Project
+
+### 🪙 Crypto Place
+
+A React-based cryptocurrency application for exploring market prices and coin information.
+
+- Fetches cryptocurrency data from APIs
+- Includes dynamic pages for individual coins
+- Displays market information and charts
+- Uses reusable components and a responsive interface
+
+**Stack:** React.js · JavaScript · REST APIs
+
+[Explore Crypto Place on GitHub](https://github.com/Hryadav777/Crypto_Place_App)
+
+## Currently Building
 
 ### 💬 Real-Time Chat Application
 
-A MERN-based chat application focused on authenticated conversations and real-time messaging.
+A full-stack MERN chat application focused on authenticated conversations and real-time messaging.
 
 - Real-time messaging with Socket.IO
 - Authentication and protected routes
@@ -56,30 +71,7 @@ A MERN-based chat application focused on authenticated conversations and real-ti
 
 **Stack:** MongoDB · Express.js · React.js · Node.js · Redux · Socket.IO
 
-[View Chat App repository](https://github.com/Hryadav777/CHAT_APP)
-
-### 🪙 Crypto Place
-
-A cryptocurrency application for exploring market prices and coin information.
-
-- Fetches cryptocurrency data from APIs
-- Dynamic pages for individual coins
-- Market information and charts
-- Responsive React interface
-
-**Stack:** React.js · REST APIs
-
-[View Crypto Place repository](https://github.com/Hryadav777/Crypto_Place_App)
-
-### 📝 Notes Management App
-
-A lightweight JavaScript application for creating and managing notes.
-
-- Add, edit, and delete notes
-- Stores notes in LocalStorage
-- Built with core JavaScript and DOM manipulation
-
-**Stack:** JavaScript · HTML · CSS · LocalStorage
+*Repository is currently private while the project is being tested and polished.*
 
 ## Experience
 
@@ -87,10 +79,10 @@ A lightweight JavaScript application for creating and managing notes.
 
 *March 2025 – August 2025*
 
-- Worked on web application modules using the MERN stack.
-- Built responsive interfaces with React and Tailwind CSS.
+- Shipped production modules using the MERN stack.
+- Built responsive React and Tailwind interfaces, helping reduce cross-device issues by **25%**.
 - Integrated REST APIs and MongoDB-backed features.
-- Collaborated with a development team using Git and GitHub.
+- Collaborated with a **5+ member** team using Git, GitHub, and code reviews.
 
 ## GitHub Overview
 
