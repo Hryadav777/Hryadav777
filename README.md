@@ -1,11 +1,6 @@
 <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0ea5e9,100:6366f1&text=Hariom%20Yadav&fontColor=ffffff&fontSize=52&fontAlignY=38&desc=Web%20Developer%20%C2%B7%20React%20%C2%B7%20Node.js%20%C2%B7%20MongoDB&descAlignY=58&descSize=18" alt="Hariom Yadav banner" /> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=640&lines=Frontend-focused+MERN+Developer;I+build+fast%2C+responsive+interfaces;Real-time+apps+%7C+REST+APIs+%7C+Clean+code" alt="Typing animation" /> <br/>
 
-<br/>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-hryadav777-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hryadav777)
-[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hryadav777111@gmail.com)
-
-</div>
+LinkedIn Email
 
 </div>
 👨‍💻 About Me
@@ -14,15 +9,13 @@ I build web applications that feel quick, look clean, and work on every screen. 
 
 During my internship at Kangaroo Software, I shipped production modules on the MERN stack, built responsive UIs that cut cross-device issues by 25%, and worked in a 5+ member team using Git-based code reviews.
 
-js
-const hariom = {
-  role: "Web Developer (Frontend-focused, MERN)",
-  education: "B.Tech in Computer Science Engineering, 2024",
-  experience: "Web Developer Intern @ Kangaroo Software Pvt. Ltd.",
-  strengths: ["Responsive UI", "State management", "REST APIs", "Real-time apps", "Teamwork"],
-  currentlyExploring: ["Scalable app architecture", "Performance optimization"],
-  motto: "Build it clean. Make it fast. Ship it."
-};
+	
+🎯 Role	Web Developer, frontend-focused MERN
+🎓 Education	B.Tech in Computer Science Engineering (2024)
+💼 Experience	Web Developer Intern at Kangaroo Software Pvt. Ltd.
+💪 Strengths	Responsive UI · State management · REST APIs · Real-time apps · Teamwork
+🔭 Exploring	Scalable app architecture · Performance optimization
+💡 Motto	Build it clean. Make it fast. Ship it.
 🛠️ Tech Stack
 <div align="center"> <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind&theme=dark" alt="Frontend" /> <br/> <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb&theme=dark" alt="Backend" /> <br/> <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Tools" /> </div>
 Area	Technologies
