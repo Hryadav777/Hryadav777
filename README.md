@@ -20,8 +20,13 @@ I'm a passionate developer focused on building web applications and improving my
 - [Crypto Place App](https://github.com/Hryadav777/Crypto_Place_App)
 - [Task Manager](https://github.com/Hryadav777/Task-Manager)
 
-### 📫 Connect With Me
-- GitHub: [@Hryadav777](https://github.com/Hryadav777)
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Hryadav777)
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-green?style=for-the-badge&logo=googlechrome)](YOUR_PORTFOLIO_URL)
 
 ---
 
