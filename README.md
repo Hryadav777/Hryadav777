@@ -27,53 +27,29 @@ My primary focus is frontend development with **React, Redux, and Tailwind CSS**
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=17&pause=1800&color=38BDF8&center=true&vCenter=true&width=420&lines=Tools+I+use+to+build+ideas" alt="Tech stack heading animation" />
+### 🎨 Frontend
+
+<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="55" alt="HTML5" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="55" alt="CSS3" /></a>
+<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="55" alt="JavaScript" /></a>
+<a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" height="55" alt="React" /></a>
+<a href="https://redux.js.org/"><img src="https://skillicons.dev/icons?i=redux" height="55" alt="Redux" /></a>
+<a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" height="55" alt="Tailwind CSS" /></a>
+
+### ⚙️ Backend & Database
+
+<a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" height="55" alt="Node.js" /></a>
+<a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" height="55" alt="Express.js" /></a>
+<a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" height="55" alt="MongoDB" /></a>
+
+### 🧑‍💻 Development Tools
+
+<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="55" alt="Git" /></a>
+<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="55" alt="GitHub" /></a>
+<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="55" alt="Visual Studio Code" /></a>
+<a href="https://www.postman.com/"><img src="https://skillicons.dev/icons?i=postman" height="55" alt="Postman" /></a>
 
 <br />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=38&color=0:0ea5e9,100:6366f1&text=FRONTEND&fontColor=ffffff&fontSize=18&fontAlignY=55" alt="Frontend" />
-
-<br /><br />
-
-<a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="58" alt="HTML5" /></a>
-&nbsp;&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="58" alt="CSS3" /></a>
-&nbsp;&nbsp;
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="58" alt="JavaScript" /></a>
-&nbsp;&nbsp;
-<a href="https://react.dev/"><img src="https://skillicons.dev/icons?i=react" height="58" alt="React" /></a>
-&nbsp;&nbsp;
-<a href="https://redux.js.org/"><img src="https://skillicons.dev/icons?i=redux" height="58" alt="Redux" /></a>
-&nbsp;&nbsp;
-<a href="https://tailwindcss.com/"><img src="https://skillicons.dev/icons?i=tailwind" height="58" alt="Tailwind CSS" /></a>
-
-<br /><br />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=38&color=0:6366f1,100:8b5cf6&text=BACKEND%20%26%20DATABASE&fontColor=ffffff&fontSize=18&fontAlignY=55" alt="Backend and database" />
-
-<br /><br />
-
-<a href="https://nodejs.org/"><img src="https://skillicons.dev/icons?i=nodejs" height="58" alt="Node.js" /></a>
-&nbsp;&nbsp;
-<a href="https://expressjs.com/"><img src="https://skillicons.dev/icons?i=express" height="58" alt="Express.js" /></a>
-&nbsp;&nbsp;
-<a href="https://www.mongodb.com/"><img src="https://skillicons.dev/icons?i=mongodb" height="58" alt="MongoDB" /></a>
-
-<br /><br />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&height=38&color=0:8b5cf6,100:0ea5e9&text=DEVELOPMENT%20TOOLS&fontColor=ffffff&fontSize=18&fontAlignY=55" alt="Development tools" />
-
-<br /><br />
-
-<a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="58" alt="Git" /></a>
-&nbsp;&nbsp;
-<a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="58" alt="GitHub" /></a>
-&nbsp;&nbsp;
-<a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="58" alt="Visual Studio Code" /></a>
-&nbsp;&nbsp;
-<a href="https://www.postman.com/"><img src="https://skillicons.dev/icons?i=postman" height="58" alt="Postman" /></a>
-
-<br /><br />
 
 <img src="https://capsule-render.vercel.app/api?type=soft&height=36&color=0:0f172a,100:1e293b&text=LEARN%20%E2%80%A2%20BUILD%20%E2%80%A2%20IMPROVE&fontColor=7dd3fc&fontSize=15" alt="Learn build improve" />
 
